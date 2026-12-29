@@ -19,3 +19,7 @@ python BTI_core.py
 
 # Teste automate
 python -m unittest test_Proiect.py
+
+- **Etape concrete:** explicarea împărțirii modulo-2 (CRC-8), schița de cod/teste,
+					adaptarea la Python 3.9 în Visual Studio și organizarea commit-urilor.
+
