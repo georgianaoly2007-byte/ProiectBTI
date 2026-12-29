@@ -22,4 +22,5 @@ python -m unittest test_Proiect.py
 
 - **Etape concrete:** explicarea împărțirii modulo-2 (CRC-8), schița de cod/teste,
 					adaptarea la Python 3.9 în Visual Studio și organizarea commit-urilor.
-
+- **Verificare finală:** testat local (`unittest` + `BTI_gui.py`), repository public pe GitHub,
+						pregătit pentru videoclipul demonstrativ (termen limită: 22 ianuarie 2027).
