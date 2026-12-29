@@ -26,6 +26,11 @@ class TestCRC8(unittest.TestCase):
         res = compute_crc8("00000000")
         self.assertEqual(res["crc_bits"], "00000000")
         self.assertTrue(verify_crc8(str(res["encoded"])))
+    def test_detect_corrupted_bit(self):
+        res = compute_crc8("10110011")
+        encoded = list(str(res["encoded"]))
+        encoded[0] = "0" if encoded[0] == "1" else "1"
+        self.assertFalse(verify_crc8("".join(encoded)))
 
 
 if __name__ == "__main__":
