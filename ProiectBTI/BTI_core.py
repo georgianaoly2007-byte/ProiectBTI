@@ -3,6 +3,7 @@ Modulul de bază pentru codificarea CRC-8 (polinom 0x07: x^8 + x^2 + x + 1).
 Permite validarea dimensiunii și a șirului de biți, calculul CRC-8
 și returnarea pașilor intermediari ai împărțirii modulo-2 (XOR).
 """
+# Versiunea V1: structura initiala si logica de baza CRC-8
 
 from typing import Dict, Tuple
 
